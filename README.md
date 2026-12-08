@@ -1,5 +1,7 @@
 # MetaStrip
 
+> **Guide & Preview:** [amarnl.github.io/guides/metastrip.html](https://amarnl.github.io/guides/metastrip.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (pure Python 3.12 stdlib, zero external dependencies)
 
 Cross-platform metadata & privacy scrubber. Inspects and strips EXIF/APPn/comment markers from JPEG images, non-critical text/EXIF/time chunks from PNG images, and `docProps/*.xml` metadata + archive comments from ZIP/OOXML documents (`docx`, `xlsx`, `pptx`, `zip`).
